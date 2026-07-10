@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Lesson — Iqra Academy</title>
+  <meta name="description" content="Book a one-on-one Qur'an, Arabic, or Islamic studies lesson with a certified teacher. Your first trial lesson is free.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5d47'/%3E%3Crect x='18' y='18' width='28' height='28' fill='%23e9d9ae'/%3E%3Crect x='18' y='18' width='28' height='28' fill='%23e9d9ae' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%230f5d47'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="booking">
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark arabic">اقرأ</span>
+        <span class="brand-text">Iqra <em>Academy</em></span>
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html#courses">Courses</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#teachers">Teachers</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <div id="authArea"></div>
+        <a href="dashboard.html" class="btn btn-gold">My dashboard</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero on-dark">
+    <div class="container">
+      <p class="hero-eyebrow arabic">تَوَكَّلْ عَلَى اللَّهِ</p>
+      <h1>Book your lesson</h1>
+      <p>Choose a course, a teacher, and a time. Your first trial lesson is free — no card required.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container booking-layout">
+
+      <!-- Booking form -->
+      <div class="panel" id="bookingPanel">
+        <div class="notice" id="signinNotice">
+          <span>🔑</span>
+          <span>You'll need an account to confirm your booking. You can fill everything in now — we'll save your choices while you <a href="account.html?next=booking.html">sign in</a> or create an account at the end.</span>
+        </div>
+
+        <form id="bookingForm" novalidate>
+          <div class="panel-step"><span class="num">1</span> Choose your course</div>
+          <div class="choice-grid" id="courseChoices"></div>
+
+          <div class="panel-step"><span class="num">2</span> Choose a teacher</div>
+          <div class="field">
+            <select class="input" id="teacherSelect">
+              <option value="">No preference — match me with a teacher</option>
+            </select>
+          </div>
+
+          <div class="panel-step"><span class="num">3</span> Pick a date &amp; time</div>
+          <div class="field">
+            <label for="dateInput">Date <span class="hint">(next 60 days)</span></label>
+            <input type="date" class="input" id="dateInput">
+          </div>
+          <div class="field">
+            <label>Available times <span class="hint">(shown in your local time, 60-minute lessons)</span></label>
+            <div class="slot-grid" id="slotGrid"></div>
+          </div>
+
+          <div class="panel-step"><span class="num">4</span> Anything we should know?</div>
+          <div class="field">
+            <textarea class="input" id="notesInput" placeholder="e.g. I'm a complete beginner, I'd prefer a female teacher, my child is 7 years old…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-emerald btn-lg btn-block">Confirm booking</button>
+        </form>
+      </div>
+
+      <!-- Confirmation (hidden until booked) -->
+      <div class="panel confirm-wrap" id="confirmPanel" hidden>
+        <div class="confirm-check">✓</div>
+        <h2>Booking confirmed!</h2>
+        <p class="confirm-ref" id="confirmRef"></p>
+        <div class="confirm-details" id="confirmDetails"></div>
+        <p style="color:var(--ink-soft); font-size:0.95rem;">We've saved this lesson to your dashboard. You'll receive the video call link by email before your lesson.</p>
+        <div class="hero-cta" style="justify-content:center;">
+          <a href="dashboard.html" class="btn btn-emerald">Go to my dashboard</a>
+          <a href="booking.html" class="btn btn-outline">Book another lesson</a>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <aside>
+        <div class="aside-card gold">
+          <h3>Your booking summary</h3>
+          <div id="summaryBox"></div>
+        </div>
+        <div class="aside-card">
+          <h3>What to expect</h3>
+          <ul>
+            <li>A live, one-on-one video lesson with your teacher.</li>
+            <li>A short level assessment in your first session.</li>
+            <li>A personal learning plan after your trial.</li>
+            <li>Cancel or reschedule anytime from your dashboard.</li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h3>Need help?</h3>
+          <p style="font-size:0.92rem; color:var(--ink-soft); margin:0;">Email us at <a href="mailto:salam@iqra.academy" style="color:var(--emerald); font-weight:600;">salam@iqra.academy</a> and we'll reply within a day, insha'Allah.</p>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>© <span id="year"></span> Iqra Academy. All rights reserved.</span>
+        <span class="arabic">اِقْرَأْ — "Read"</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

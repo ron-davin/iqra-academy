@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In / Create Account — Iqra Academy</title>
+  <meta name="description" content="Sign in to Iqra Academy or create a free account to book lessons and manage your learning journey.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5d47'/%3E%3Crect x='18' y='18' width='28' height='28' fill='%23e9d9ae'/%3E%3Crect x='18' y='18' width='28' height='28' fill='%23e9d9ae' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%230f5d47'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="account" style="background-image: var(--pattern-green);">
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark arabic">اقرأ</span>
+        <span class="brand-text">Iqra <em>Academy</em></span>
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html#courses">Courses</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#teachers">Teachers</a>
+        <a href="index.html#pricing">Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <div id="authArea"></div>
+        <a href="booking.html" class="btn btn-gold">Book a lesson</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="auth-shell">
+    <div class="auth-card">
+      <div class="auth-head">
+        <p class="arabic">أَهْلًا وَسَهْلًا</p>
+        <h1 id="authTitle">Welcome back</h1>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="signin">Sign in</button>
+        <button class="auth-tab" data-tab="signup">Create account</button>
+      </div>
+
+      <div class="auth-body">
+        <!-- Sign in -->
+        <form id="formSignin" novalidate>
+          <div id="paneSignin">
+            <div class="field">
+              <label for="siEmail">Email</label>
+              <input type="email" class="input" id="siEmail" placeholder="you@example.com" autocomplete="email" required>
+              <div class="field-error"></div>
+            </div>
+            <div class="field">
+              <label for="siPassword">Password</label>
+              <input type="password" class="input" id="siPassword" placeholder="Your password" autocomplete="current-password" required>
+              <div class="field-error"></div>
+            </div>
+            <button type="submit" class="btn btn-emerald btn-block btn-lg">Sign in</button>
+            <p class="auth-alt">New to Iqra Academy? <button type="button" data-switch-tab="signup">Create a free account</button></p>
+          </div>
+        </form>
+
+        <!-- Sign up -->
+        <form id="formSignup" novalidate>
+          <div id="paneSignup" hidden>
+            <div class="field">
+              <label for="suName">Full name</label>
+              <input type="text" class="input" id="suName" placeholder="e.g. Aisha Rahman" autocomplete="name" required>
+              <div class="field-error"></div>
+            </div>
+            <div class="field">
+              <label for="suEmail">Email</label>
+              <input type="email" class="input" id="suEmail" placeholder="you@example.com" autocomplete="email" required>
+              <div class="field-error"></div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="suPassword">Password <span class="hint">(6+ characters)</span></label>
+                <input type="password" class="input" id="suPassword" autocomplete="new-password" required>
+                <div class="field-error"></div>
+              </div>
+              <div class="field">
+                <label for="suConfirm">Confirm password</label>
+                <input type="password" class="input" id="suConfirm" autocomplete="new-password" required>
+                <div class="field-error"></div>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block btn-lg">Create my account</button>
+            <p class="auth-alt">Already have an account? <button type="button" data-switch-tab="signin">Sign in</button></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>© <span id="year"></span> Iqra Academy. All rights reserved.</span>
+        <span class="arabic">اِقْرَأْ — "Read"</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Dashboard — Iqra Academy</title>
+  <meta name="description" content="Manage your upcoming Qur'an, Arabic, and Islamic studies lessons at Iqra Academy.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5d47'/%3E%3Crect x='18' y='18' width='28' height='28' fill='%23e9d9ae'/%3E%3Crect x='18' y='18' width='28' height='28' fill='%23e9d9ae' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%230f5d47'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard">
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark arabic">اقرأ</span>
+        <span class="brand-text">Iqra <em>Academy</em></span>
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html#courses">Courses</a>
+        <a href="index.html#teachers">Teachers</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <div id="authArea"></div>
+        <a href="booking.html" class="btn btn-gold">Book a lesson</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="dash-greeting">
+        <div>
+          <p class="arabic">السَّلَامُ عَلَيْكُمْ</p>
+          <h1>Welcome back, <span id="dashName"></span>!</h1>
+          <p>Here's your learning journey at a glance.</p>
+        </div>
+        <button class="btn btn-outline" id="logoutBtn">Sign out</button>
+      </div>
+
+      <div class="dash-stats">
+        <div class="dash-stat">
+          <span class="ds-icon">📅</span>
+          <div><b id="statUpcoming">0</b><span>Upcoming lessons</span></div>
+        </div>
+        <div class="dash-stat">
+          <span class="ds-icon">✅</span>
+          <div><b id="statCompleted">0</b><span>Lessons completed</span></div>
+        </div>
+        <div class="dash-stat">
+          <span class="ds-icon">⭐</span>
+          <div><b id="statNext">—</b><span>Next lesson</span></div>
+        </div>
+      </div>
+
+      <div class="dash-section-title">
+        <h2>Upcoming lessons</h2>
+        <a href="booking.html" class="btn btn-emerald">+ Book a lesson</a>
+      </div>
+      <div id="upcomingList"></div>
+
+      <div id="pastSection" hidden>
+        <div class="dash-section-title">
+          <h2>Past lessons</h2>
+        </div>
+        <div id="pastList"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>© <span id="year"></span> Iqra Academy. All rights reserved.</span>
+        <span class="arabic">اِقْرَأْ — "Read"</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
