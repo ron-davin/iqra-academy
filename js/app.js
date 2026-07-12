@@ -69,7 +69,7 @@ const COURSES = [
 ];
 
 const TEACHERS = [
-  { id: "ahmad", name: "Ustadh Ahmad Karim", courses: ["tajweed", "hifz"] },
+  { id: "suaib", name: "Sheikh Suaib ibno Ibrahim", courses: ["tajweed", "hifz"] },
   { id: "maryam", name: "Ustadha Maryam Siddiqui", courses: ["hifz", "tajweed", "kids"] },
   { id: "yusuf", name: "Dr. Yusuf Rahman", courses: ["arabic", "islamic-studies"] },
   { id: "amina", name: "Ustadha Amina Bello", courses: ["kids", "foundations", "tajweed"] },
